@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-android</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>MonoGame.LevelPlay.Android</RootNamespace>
+    <AssemblyName>MonoGame.LevelPlay.Android</AssemblyName>
+    <SupportedOSPlatformVersion>21</SupportedOSPlatformVersion>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Ads\" />
+    <Folder Include="Listeners\" />
+    <Folder Include="Models\" />
+    <Folder Include="Factory\" />
+    <Folder Include="Internal\" />
+  </ItemGroup>
+</Project>

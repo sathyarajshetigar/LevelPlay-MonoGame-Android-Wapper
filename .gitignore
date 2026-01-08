@@ -1,0 +1,71 @@
+# .NET
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.nupkg
+*.snupkg
+*.user
+*.sln.user
+.vs/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Android/Gradle
+src/native/levelplay-wrapper/build/
+src/native/levelplay-wrapper/.gradle/
+src/native/levelplay-wrapper/local.properties
+*.apk
+*.aab
+*.aar
+!src/native/levelplay-wrapper/build/outputs/aar/levelplay-wrapper-release.aar
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+artifacts/
+dist/
+publish/
+
+# NuGet
+.nuget/packages/
+.nuget/NuGetScratch/
+
+# Test results
+TestResults/
+coverage/
+*.trx
+
+# Local environment
+.env
+.env.local
+local.properties
+
+# Gradle wrapper (but track the wrapper script itself)
+!src/native/levelplay-wrapper/gradlew
+!src/native/levelplay-wrapper/gradlew.bat
+!src/native/levelplay-wrapper/gradle/wrapper/gradle-wrapper.jar
+!src/native/levelplay-wrapper/gradle/wrapper/gradle-wrapper.properties
+
+# Android Studio
+.gradle/
+.Android/
+local.properties
+*.keystore
+*.jks
+
+# Misc
+*.log
+*.stackdump
+.classpath
+.project
+.settings/

@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-android</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <SupportedOSPlatformVersion>21</SupportedOSPlatformVersion>
+    <AssemblyName>LevelPlayWrapper.Android.Binding</AssemblyName>
+    <RootNamespace>LevelPlayWrapper.Android.Binding</RootNamespace>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- AAR will be added when native wrapper is complete -->
+    <!-- <AndroidLibrary Include="..\native\levelplay-wrapper\build\outputs\aar\levelplay-wrapper-release.aar"
+                    Condition="Exists('..\native\levelplay-wrapper\build\outputs\aar\levelplay-wrapper-release.aar')" /> -->
+  </ItemGroup>
+
+  <ItemGroup>
+    <TransformFile Include="Transforms\Metadata.xml" />
+    <TransformFile Include="Transforms\EnumFields.xml" />
+    <TransformFile Include="Transforms\EnumMethods.xml" />
+  </ItemGroup>
+</Project>
